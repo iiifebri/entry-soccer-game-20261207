@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TARKAM SENJA: Kampung Cup — 5v5 Indonesian twilight soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #121814;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #F8FAFC;
+  }
+  #pitch-canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    background: #121814;
+    cursor: crosshair;
+  }
+  .hint {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: #9FB3A8;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="pitch-canvas" width="1280" height="720"></canvas>
+<p class="hint">TARKAM SENJA: Kampung Cup — Garuda Kampung vs Laut Biru · WASD move · Shift sprint · Left click pass · Right click rising shot · E press · Q switch · P pause · M mute · R rematch</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
